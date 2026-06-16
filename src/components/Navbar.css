@@ -1,0 +1,17 @@
+/* Container holding the logo image and the text */
+.logo-container {
+  display: flex;
+  align-items: center; /* Aligns them perfectly center vertically */
+  gap: 12px;           /* Puts a clean space between the logo and text */
+}
+
+/* Restrict the logo height so it doesn't break your navbar layout */
+.nav-logo {
+  height: 40px;        
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-text {
+  margin: 0;           /* Removes default h1 margins causing alignment issues */
+}

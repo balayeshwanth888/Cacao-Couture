@@ -1,0 +1,381 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family :Garamond;
+}
+
+body{
+  background:#120905;
+  color:white;
+  overflow-x:hidden;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  background: rgba(18, 9, 5, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-size: 28px;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  color: #f5a623;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+
+  background: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+    url("https://images.unsplash.com/photo-1511381939415-e44015466834");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-title {
+  font-size: 4rem;
+  max-width: 800px;
+  line-height: 1.2;
+  margin: auto;
+}
+
+.hero-content p{
+  margin-top:20px;
+  font-size:1.2rem;
+}
+
+.hero-content button{
+  margin-top:30px;
+  padding:15px 40px;
+  border:none;
+  border-radius:40px;
+  background:#ffb347;
+  font-size:18px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero {
+  animation: zoomBg 20s infinite alternate;
+}
+
+@keyframes zoomBg {
+  from {
+    background-size: 100%;
+  }
+  to {
+    background-size: 110%;
+  }
+}
+
+.hero-container {
+  width: 100%;       /* Ensure it's set to 100% */
+  max-width: 100%;   /* Override any max-width constraints */
+}
+
+
+.floating{
+  position:absolute;
+  font-size:50px;
+  animation:float 6s infinite ease-in-out;
+}
+
+.choco1{
+  top:20%;
+  left:10%;
+}
+
+.choco2{
+  top:70%;
+  right:10%;
+}
+
+.choco3{
+  top:30%;
+  right:15%;
+}
+
+@keyframes float{
+  0%,100%{
+    transform:translateY(0);
+  }
+  50%{
+    transform:translateY(-40px);
+  }
+}
+
+.about,
+.story,
+.testimonials {
+  padding: 120px 10%;
+  text-align: center;
+}
+
+.testimonials h2 {
+  margin-bottom: 50px;
+  font-size: 2.5rem;
+}
+
+.testimonials-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background: #20110a;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 300px;
+  transition: 0.4s;
+  position: relative;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+.testimonial-card p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.testimonial-card h4 {
+  color: #ffb347;
+}
+
+.testimonial-card span {
+  font-size: 0.8rem;
+  color: #aaa;
+}
+
+.testimonial-card:hover {
+  box-shadow: 0 0 25px rgba(255, 179, 71, 0.4);
+}
+
+.glass-card{
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,.1);
+  padding:50px;
+  border-radius:25px;
+}
+
+.products{
+  padding:120px 10%;
+}
+
+.products h2{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.product-card{
+  background:#20110a;
+  border-radius:25px;
+  overflow:hidden;
+  transition:.4s;
+}
+
+.product-card:hover{
+  transform:translateY(-15px) scale(1.03);
+}
+
+.product-card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.product-card h3{
+  padding:20px;
+}
+
+.story {
+  padding: 120px 10%;
+  background: linear-gradient(135deg,#2b160d,#140905);
+}
+
+.story-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.story-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.story-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.story-text p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.story-stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.story-stats h3 {
+  color: #ffb347;
+  font-size: 2rem;
+}
+
+.story-stats span {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.story-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.story-image img {
+  width: 100%;
+  border-radius: 20px;
+  transition: 0.5s;
+}
+
+.story-image img:hover {
+  transform: scale(1.05);
+}
+
+.review-box{
+  background:#20110a;
+  padding:40px;
+  border-radius:20px;
+  margin-top:30px;
+}
+
+.footer {
+  background: #0d0603;
+  padding: 60px 10% 20px;
+  color: #ddd;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer h3 {
+  color: #ffb347;
+  font-size: 1.8rem;
+}
+
+.footer h4 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.footer p {
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffb347;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  font-size: 0.85rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.logo {
+  display: flex;
+  align-items: center; /* Vertically centers the logo image and text */
+  gap: 12px;           /* Gives a nice breathing room between image and text */
+}
+
+.logo-img {
+  width: 40px;         /* Adjust this if you want the logo bigger or smaller */
+  height: 40px;
+  border-radius: 50%;  /* Ensures the brown circle stays perfectly round */
+  object-fit: cover;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffcf7f;      /* Your custom golden text color */
+  font-family: 'Georgia', serif; /* Optional: A nice elegant font for "Couture" */
+}
